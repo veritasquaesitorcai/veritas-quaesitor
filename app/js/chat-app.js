@@ -3593,7 +3593,7 @@
             const response = await fetch(CONFIG.apiEndpoint, {
                 method: 'POST',
                 headers: requestHeaders(),
-                body: JSON.stringify(Object.assign({ message: message, history: history, stream: true, lastMode: lastMode, clientCaps: ['ui', 'oria'], voice },
+                body: JSON.stringify(Object.assign({ message: message, client: 'vqchat', history: history, stream: true, lastMode: lastMode, clientCaps: ['ui', 'oria'], voice },
                                                    notesForRequest(message), oriaForRequest()))
             });
 
